@@ -1,0 +1,166 @@
+# Privacy Policy for FinAI
+
+**Last Updated: January 13, 2026**
+
+## Introduction
+
+Welcome to FinAI ("we," "our," or "us"). We are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our FinAI mobile application (the "App").
+
+By using the App, you agree to the collection and use of information in accordance with this policy.
+
+## Information We Collect
+
+### Personal Information
+- **Account Information**: Email address, display name, and profile information you provide during registration
+- **Authentication Data**: Passwords, biometric data (fingerprint/face recognition) stored locally on your device
+- **Device Information**: Device type, operating system, unique device identifiers, and app usage statistics
+
+### Financial Information
+- **Transaction Data**: Income, expenses, categories, amounts, dates, and descriptions you enter
+- **Budget Information**: Budget limits, spending categories, and financial goals you set
+- **Borrow/Lend Records**: Information about money borrowed or lent, including amounts and parties involved
+- **Financial Goals**: Savings targets, timelines, and progress tracking data
+
+### Usage Information
+- **App Usage Data**: Features used, time spent in app, pages viewed, and user interactions
+- **Performance Data**: App crashes, error reports, and performance metrics
+- **Advertising Data**: Ad interactions and preferences for personalized advertising
+
+## How We Use Your Information
+
+### Core Functionality
+- To provide and maintain the FinAI service
+- To process and store your financial transactions and data
+- To enable biometric authentication and secure access
+- To sync your data across devices via Firebase
+
+### Analytics and Improvement
+- To analyze usage patterns and improve app functionality
+- To troubleshoot technical issues and enhance user experience
+- To develop new features based on user behavior patterns
+
+### Advertising
+- To display relevant advertisements within the app
+- To measure ad performance and effectiveness
+- To provide personalized ad experiences (with your consent)
+
+### Communication
+- To send important service updates and notifications
+- To respond to customer support inquiries
+- To provide account-related communications
+
+## Data Storage and Security
+
+### Data Storage
+- **Local Storage**: Biometric data and some preferences are stored locally on your device
+- **Cloud Storage**: Financial data, user profiles, and app data are stored in Firebase Firestore
+- **Secure Storage**: Sensitive authentication data uses Flutter Secure Storage
+
+### Security Measures
+- **Encryption**: All data in transit and at rest is encrypted using industry-standard protocols
+- **Access Controls**: Strict access controls limit data access to authorized personnel only
+- **Regular Audits**: Security audits and vulnerability assessments are performed regularly
+- **Data Minimization**: We only collect and retain data necessary for app functionality
+
+## Data Sharing and Disclosure
+
+We do not sell, trade, or otherwise transfer your personal information to third parties, except in the following circumstances:
+
+### Service Providers
+- **Firebase**: Google Firebase for authentication, database, and cloud functions
+- **Google AdMob**: For displaying advertisements within the app
+- **Analytics Providers**: For app usage analytics and crash reporting
+
+### Legal Requirements
+- When required by law or to protect our rights
+- In response to legal process (court orders, subpoenas)
+- To investigate potential violations of our Terms of Service
+- To protect against fraud, security threats, or illegal activity
+
+### Business Transfers
+- In the event of a merger, acquisition, or sale of assets
+- Your data may be transferred as part of such transactions
+
+## International Data Transfers
+
+Your data may be transferred to and processed in countries other than your own. We ensure that such transfers comply with applicable data protection laws and implement appropriate safeguards.
+
+## Your Rights and Choices
+
+### Access and Control
+- **Access**: You can view and download your data through the app
+- **Correction**: You can update your personal information within the app
+- **Deletion**: You can delete your account and associated data
+- **Data Portability**: You can export your financial data in standard formats
+
+### Opt-out Options
+- **Advertising**: You can opt-out of personalized advertising through device settings
+- **Analytics**: You can limit analytics collection through app settings
+- **Notifications**: You can control push notifications in your device settings
+
+### Account Deletion
+You can delete your account at any time through the app settings. Upon deletion:
+- All your financial data will be permanently removed
+- Your account will be deactivated
+- Some anonymized data may be retained for legal and analytical purposes
+
+## Cookies and Tracking Technologies
+
+The App may use:
+- **Local Storage**: For app preferences and offline functionality
+- **Firebase Analytics**: For usage tracking and app performance
+- **Advertising Identifiers**: For ad personalization and measurement
+
+## Third-Party Services
+
+### Firebase
+We use Google Firebase for:
+- User authentication and account management
+- Cloud database storage (Firestore)
+- Cloud functions for backend processing
+- Analytics and crash reporting
+
+### Google AdMob
+We use Google AdMob to display advertisements. AdMob may collect:
+- Device information and advertising identifiers
+- App usage data for ad targeting
+- Ad interaction data for performance measurement
+
+## Children's Privacy
+
+The App is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.
+
+## Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will notify you of any changes by:
+- Posting the new Privacy Policy within the app
+- Sending a notification through the app
+- Updating the "Last Updated" date at the top of this policy
+
+Your continued use of the App after changes become effective constitutes acceptance of the updated policy.
+
+## Contact Us
+
+If you have any questions about this Privacy Policy or our data practices, please contact us:
+
+**Email**: privacy@finai.app
+**App Support**: Through the app's help section
+
+## Compliance
+
+This Privacy Policy complies with:
+- General Data Protection Regulation (GDPR) for EU users
+- California Consumer Privacy Act (CCPA) for California residents
+- Other applicable data protection laws
+
+## Data Retention
+
+We retain your data for as long as your account is active or as needed to provide services. Financial data is retained until you delete your account. Some anonymized data may be retained for analytical purposes after account deletion.
+
+## Third-Party Links
+
+The App may contain links to third-party websites or services. We are not responsible for the privacy practices of these third parties. We encourage you to review their privacy policies.
+
+---
+
+Thank you for using FinAI. Your trust is important to us, and we're committed to protecting your privacy.
